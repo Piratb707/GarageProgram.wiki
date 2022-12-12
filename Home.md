@@ -1,1 +1,1 @@
-GARAGE Python + SQLite example .
+GARAGE programm, Python + SQLite example .
