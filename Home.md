@@ -1,0 +1,1 @@
+GARAGE Python + SQLite example .
